@@ -1,11 +1,11 @@
-![Sajid Durrani - Banner](sajid_banner.png)
+![Sajid Durrani Header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=230&section=header&text=Sajid%20Durrani&fontSize=70&fontColor=fff&fontAlignY=35)
 
 # ⚡ Sajid Durrani
 ### Full Stack Developer & Frontend Engineer
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=00F0FF&center=true&vCenter=true&width=500&lines=Crafting+Pixel-Perfect+UIs;Scaling+Full+Stack+Systems;2%2B+Years+of+Experience;React+%7C+Next.js+%7C+Node.js)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sajiddurrani) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sajiddurrani@example.com) [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=cyan)](https://msajid.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=cyan)](https://msajid.vercel.app)
 
 ---
 
@@ -60,7 +60,6 @@ I am a results-driven **Full Stack Developer** and **Frontend Engineer** with **
 
 ### 🤝 Let's Connect!
 - 💻 Portfolio: [msajid.vercel.app](https://msajid.vercel.app)
-- 📧 Direct Email: [sajiddurrani@example.com](mailto:sajiddurrani@example.com)
 - 📄 Professional CV: [Download Resume](https://msajid.vercel.app/resume.pdf)
 
 ![Sajid's Views](https://komarev.com/normal-badge.png?id=msajiddurrani&color=00F0FF&style=flat-square)

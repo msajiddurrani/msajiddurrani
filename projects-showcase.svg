@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="1200" height="456" role="img" aria-label="Flagship Projects Showcase by Muhammad Sajid Durrani">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1B"/>
+      <stop offset="100%" stop-color="#0D152C"/>
+    </linearGradient>
+    <linearGradient id="shimmerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cardShadow" x="-8%" y="-8%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+
+    @keyframes blinkDot { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes waveBar { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
+    .dot-live { animation: blinkDot 1.8s ease-in-out infinite; }
+  </style>
+
+  <!-- ==================== ROW 1 (y=12..218) ==================== -->
+
+  <!-- PROJECT 1: SOP FORGE (x=14..388) -->
+  <g filter="url(#cardShadow)">
+    <rect x="18" y="18" width="374" height="202" rx="18" fill="#00F0FF" opacity="0.14"/>
+    <rect x="14" y="12" width="374" height="202" rx="18" fill="url(#pBg)" stroke="#00F0FF" stroke-opacity="0.48" stroke-width="1.3"/>
+    <!-- Animated Top Scan Accent -->
+    <rect x="28" y="12" width="120" height="2.8" rx="1.4" fill="#00F0FF" filter="url(#pGlow)"/>
+
+    <!-- Badge + Status -->
+    <rect x="32" y="30" width="136" height="22" rx="11" fill="#072235" stroke="#00F0FF" stroke-opacity="0.5"/>
+    <text x="100" y="45" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#7DD3FC">ENTERPRISE AI VOICE</text>
+    <circle class="dot-live" cx="322" cy="41" r="4" fill="#10B981" filter="url(#pGlow)"/>
+    <text x="332" y="45" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">LIVE</text>
+
+    <!-- Animated Voice Waveform Graphic (top-right inside card) -->
+    <g transform="translate(310, 74)" fill="#00F0FF" opacity="0.75">
+      <rect x="0" y="10" width="4" height="16" rx="2"><animate attributeName="height" values="8;24;8" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="14;6;14" dur="1.1s" repeatCount="indefinite"/></rect>
+      <rect x="8" y="4" width="4" height="28" rx="2"><animate attributeName="height" values="24;10;24" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="6;13;6" dur="0.9s" repeatCount="indefinite"/></rect>
+      <rect x="16" y="8" width="4" height="20" rx="2"><animate attributeName="height" values="10;28;10" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="13;4;13" dur="1.3s" repeatCount="indefinite"/></rect>
+      <rect x="24" y="2" width="4" height="32" rx="2"><animate attributeName="height" values="28;12;28" dur="1.0s" repeatCount="indefinite"/><animate attributeName="y" values="4;12;4" dur="1.0s" repeatCount="indefinite"/></rect>
+      <rect x="32" y="9" width="4" height="18" rx="2"><animate attributeName="height" values="12;22;12" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="12;7;12" dur="1.2s" repeatCount="indefinite"/></rect>
+      <rect x="40" y="12" width="4" height="12" rx="2"><animate attributeName="height" values="18;8;18" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="9;14;9" dur="0.85s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <text x="32" y="86" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">SOP Forge</text>
+    <text x="32" y="114" class="sans" font-size="12.5" fill="#CBD5E1">Real-time voice-triage engine streaming audio</text>
+    <text x="32" y="132" class="sans" font-size="12.5" fill="#CBD5E1">over WebSockets into FastAPI, Groq intent</text>
+    <text x="32" y="150" class="sans" font-size="12.5" fill="#CBD5E1">routing &amp; ElevenLabs conversational TTS.</text>
+
+    <!-- Stack Pills -->
+    <g transform="translate(32, 168)" class="mono" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="66" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="33" y="16" text-anchor="middle" fill="#E2E8F0">Next.js</text>
+      <rect x="74" y="0" width="66" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="107" y="16" text-anchor="middle" fill="#38BDF8">FastAPI</text>
+      <rect x="148" y="0" width="52" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="174" y="16" text-anchor="middle" fill="#C084FC">Groq</text>
+      <rect x="208" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="250" y="16" text-anchor="middle" fill="#6EE7B7">WebSockets</text>
+    </g>
+  </g>
+
+  <!-- PROJECT 2: VANGUARD ATHLETIC LAB (x=413..787) -->
+  <g filter="url(#cardShadow)">
+    <rect x="417" y="18" width="374" height="202" rx="18" fill="#A855F7" opacity="0.14"/>
+    <rect x="413" y="12" width="374" height="202" rx="18" fill="url(#pBg)" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="427" y="12" width="120" height="2.8" rx="1.4" fill="#A855F7" filter="url(#pGlow)"/>
+
+    <rect x="431" y="30" width="154" height="22" rx="11" fill="#1D1036" stroke="#A855F7" stroke-opacity="0.55"/>
+    <text x="508" y="45" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#E9D5FF">MULTIMODAL AI FITNESS</text>
+    <circle class="dot-live" cx="721" cy="41" r="4" fill="#10B981" filter="url(#pGlow)"/>
+    <text x="731" y="45" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">LIVE</text>
+
+    <!-- Animated Pulse Heartbeat / Diagnostic Ring -->
+    <g transform="translate(734, 88)" fill="none">
+      <circle cx="0" cy="0" r="18" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="18" stroke="#C084FC" stroke-width="2" stroke-dasharray="28 85">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M -10 1 L -4 1 L -1 -7 L 3 7 L 6 1 L 10 1" stroke="#E9D5FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="431" y="86" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Vanguard Athletic Lab</text>
+    <text x="431" y="114" class="sans" font-size="12.5" fill="#CBD5E1">Full athlete workspace fusing macro/diet tools,</text>
+    <text x="431" y="132" class="sans" font-size="12.5" fill="#CBD5E1">structured academy routes &amp; Gemini diagnostics</text>
+    <text x="431" y="150" class="sans" font-size="12.5" fill="#CBD5E1">accepting text, image uploads &amp; voice speech.</text>
+
+    <g transform="translate(431, 168)" class="mono" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="66" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="33" y="16" text-anchor="middle" fill="#E2E8F0">Next.js</text>
+      <rect x="74" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="116" y="16" text-anchor="middle" fill="#C084FC">Gemini API</text>
+      <rect x="166" y="0" width="74" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="203" y="16" text-anchor="middle" fill="#FBBF24">Firebase</text>
+      <rect x="248" y="0" width="62" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="279" y="16" text-anchor="middle" fill="#38BDF8">Motion</text>
+    </g>
+  </g>
+
+  <!-- PROJECT 3: CONTEXT BRIDGE (x=812..1186) -->
+  <g filter="url(#cardShadow)">
+    <rect x="816" y="18" width="374" height="202" rx="18" fill="#10B981" opacity="0.14"/>
+    <rect x="812" y="12" width="374" height="202" rx="18" fill="url(#pBg)" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="826" y="12" width="120" height="2.8" rx="1.4" fill="#10B981" filter="url(#pGlow)"/>
+
+    <rect x="830" y="30" width="152" height="22" rx="11" fill="#062820" stroke="#10B981" stroke-opacity="0.55"/>
+    <text x="906" y="45" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">AI DEVTOOL EXTENSION</text>
+    <text x="1166" y="45" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8">MANIFEST V3</text>
+
+    <!-- Animated Bridge Link Nodes -->
+    <g transform="translate(1110, 88)">
+      <circle cx="-18" cy="0" r="6" fill="#10B981" fill-opacity="0.3" stroke="#6EE7B7" stroke-width="1.5"/>
+      <circle cx="18" cy="0" r="6" fill="#00F0FF" fill-opacity="0.3" stroke="#00F0FF" stroke-width="1.5"/>
+      <line x1="-11" y1="0" x2="11" y2="0" stroke="#6EE7B7" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <circle cx="-11" cy="0" r="2.5" fill="#FFFFFF">
+        <animate attributeName="cx" values="-11;11;-11" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="830" y="86" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Context Bridge</text>
+    <text x="830" y="114" class="sans" font-size="12.5" fill="#CBD5E1">Local-first Chrome extension capturing code</text>
+    <text x="830" y="132" class="sans" font-size="12.5" fill="#CBD5E1">&amp; exact links across ChatGPT, Claude &amp; Gemini</text>
+    <text x="830" y="150" class="sans" font-size="12.5" fill="#CBD5E1">into a unified dashboard, popup &amp; side panel.</text>
+
+    <g transform="translate(830, 168)" class="mono" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="42" y="16" text-anchor="middle" fill="#38BDF8">TypeScript</text>
+      <rect x="92" y="0" width="62" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="123" y="16" text-anchor="middle" fill="#6EE7B7">Plasmo</text>
+      <rect x="162" y="0" width="58" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="191" y="16" text-anchor="middle" fill="#E2E8F0">React</text>
+      <rect x="228" y="0" width="90" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="273" y="16" text-anchor="middle" fill="#FDE047">Local-First</text>
+    </g>
+  </g>
+
+  <!-- ==================== ROW 2 (y=236..442) ==================== -->
+
+  <!-- PROJECT 4: AXIOM AI & CRM (x=14..388) -->
+  <g filter="url(#cardShadow)">
+    <rect x="18" y="242" width="374" height="202" rx="18" fill="#38BDF8" opacity="0.14"/>
+    <rect x="14" y="236" width="374" height="202" rx="18" fill="url(#pBg)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.3"/>
+    <rect x="28" y="236" width="120" height="2.8" rx="1.4" fill="#38BDF8" filter="url(#pGlow)"/>
+
+    <rect x="32" y="254" width="146" height="22" rx="11" fill="#0A2036" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="105" y="269" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#BAE6FD">REAL-TIME SAAS · RAG</text>
+    <circle class="dot-live" cx="322" cy="265" r="4" fill="#10B981" filter="url(#pGlow)"/>
+    <text x="332" y="269" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">LIVE</text>
+
+    <!-- Mini Isometric Cube Icon -->
+    <g transform="translate(334, 312)">
+      <polygon points="0,-16 15,-7 0,2 -15,-7" fill="#38BDF8" fill-opacity="0.45" stroke="#BAE6FD" stroke-width="1.2"/>
+      <polygon points="-15,-7 0,2 0,18 -15,9" fill="#0284C7" fill-opacity="0.45" stroke="#38BDF8" stroke-width="1.2"/>
+      <polygon points="0,2 15,-7 15,9 0,18" fill="#0369A1" fill-opacity="0.55" stroke="#0EA5E9" stroke-width="1.2"/>
+    </g>
+
+    <text x="32" y="310" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Axiom CRM &amp; AI</text>
+    <text x="32" y="338" class="sans" font-size="12.5" fill="#CBD5E1">Connected sales pipeline &amp; RAG knowledge</text>
+    <text x="32" y="356" class="sans" font-size="12.5" fill="#CBD5E1">portal with real-time Firestore sync, Google</text>
+    <text x="32" y="374" class="sans" font-size="12.5" fill="#CBD5E1">OAuth &amp; strict tenant-isolated data rules.</text>
+
+    <g transform="translate(32, 392)" class="mono" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="58" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="29" y="16" text-anchor="middle" fill="#E2E8F0">React</text>
+      <rect x="66" y="0" width="74" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="103" y="16" text-anchor="middle" fill="#FBBF24">Firebase</text>
+      <rect x="148" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="190" y="16" text-anchor="middle" fill="#38BDF8">TypeScript</text>
+      <rect x="240" y="0" width="74" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="277" y="16" text-anchor="middle" fill="#C084FC">Vector DB</text>
+    </g>
+  </g>
+
+  <!-- PROJECT 5: TERRASPHERE-3D (x=413..787) -->
+  <g filter="url(#cardShadow)">
+    <rect x="417" y="242" width="374" height="202" rx="18" fill="#F59E0B" opacity="0.14"/>
+    <rect x="413" y="236" width="374" height="202" rx="18" fill="url(#pBg)" stroke="#F59E0B" stroke-opacity="0.48" stroke-width="1.3"/>
+    <rect x="427" y="236" width="120" height="2.8" rx="1.4" fill="#F59E0B" filter="url(#pGlow)"/>
+
+    <rect x="431" y="254" width="152" height="22" rx="11" fill="#2A1A06" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="507" y="269" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FDE68A">3D GEOSPATIAL WEBGL</text>
+    <text x="767" y="269" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24">THREE.JS</text>
+
+    <!-- Animated Wireframe 3D Globe Icon -->
+    <g transform="translate(734, 312)" fill="none" stroke="#FBBF24">
+      <circle cx="0" cy="0" r="18" stroke-width="1.4"/>
+      <ellipse cx="0" cy="0" rx="9" ry="18" stroke-opacity="0.7" stroke-width="1.1"/>
+      <ellipse cx="0" cy="0" rx="18" ry="7" stroke-opacity="0.7" stroke-width="1.1"/>
+      <circle cx="0" cy="-18" r="2.6" fill="#FFFFFF" stroke="none">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="431" y="310" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Terrasphere-3D</text>
+    <text x="431" y="338" class="sans" font-size="12.5" fill="#CBD5E1">Interactive Three.js spatial globe combining</text>
+    <text x="431" y="356" class="sans" font-size="12.5" fill="#CBD5E1">live satellite &amp; weather telemetry layers with</text>
+    <text x="431" y="374" class="sans" font-size="12.5" fill="#CBD5E1">contextual Gemini AI geospatial insights.</text>
+
+    <g transform="translate(431, 392)" class="mono" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="74" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="37" y="16" text-anchor="middle" fill="#FDE047">Three.js</text>
+      <rect x="82" y="0" width="52" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="108" y="16" text-anchor="middle" fill="#C084FC">Vite</text>
+      <rect x="142" y="0" width="84" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="184" y="16" text-anchor="middle" fill="#38BDF8">Gemini API</text>
+      <rect x="234" y="0" width="60" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="264" y="16" text-anchor="middle" fill="#E2E8F0">WebGL</text>
+    </g>
+  </g>
+
+  <!-- PROJECT 6: SAVYORA & CREAMY (x=812..1186) -->
+  <g filter="url(#cardShadow)">
+    <rect x="816" y="242" width="374" height="202" rx="18" fill="#EC4899" opacity="0.14"/>
+    <rect x="812" y="236" width="374" height="202" rx="18" fill="url(#pBg)" stroke="#EC4899" stroke-opacity="0.48" stroke-width="1.3"/>
+    <rect x="826" y="236" width="120" height="2.8" rx="1.4" fill="#EC4899" filter="url(#pGlow)"/>
+
+    <rect x="830" y="254" width="154" height="22" rx="11" fill="#2D0C20" stroke="#EC4899" stroke-opacity="0.55"/>
+    <text x="907" y="269" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FBCFE8">MOTION BRAND EXPERIENCES</text>
+    <circle class="dot-live" cx="1120" cy="265" r="4" fill="#10B981" filter="url(#pGlow)"/>
+    <text x="1130" y="269" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">LIVE</text>
+
+    <!-- Animated Diamond Spark -->
+    <g transform="translate(1134, 312)">
+      <polygon points="0,-16 14,0 0,16 -14,0" fill="#EC4899" fill-opacity="0.25" stroke="#F472B6" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+      </polygon>
+      <circle cx="0" cy="0" r="4" fill="#FBCFE8"/>
+    </g>
+
+    <text x="830" y="310" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Savyora &amp; Creamy</text>
+    <text x="830" y="338" class="sans" font-size="12.5" fill="#CBD5E1">Editorial Next.js fitness club &amp; interactive</text>
+    <text x="830" y="356" class="sans" font-size="12.5" fill="#CBD5E1">artisanal flavor-builder storefront powered by</text>
+    <text x="830" y="374" class="sans" font-size="12.5" fill="#CBD5E1">GSAP, Motion choreography &amp; WhatsApp flows.</text>
+
+    <g transform="translate(830, 392)" class="mono" font-size="10" font-weight="700">
+      <rect x="0" y="0" width="66" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="33" y="16" text-anchor="middle" fill="#E2E8F0">Next.js</text>
+      <rect x="74" y="0" width="56" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="102" y="16" text-anchor="middle" fill="#6EE7B7">GSAP</text>
+      <rect x="138" y="0" width="64" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="170" y="16" text-anchor="middle" fill="#F472B6">Motion</text>
+      <rect x="210" y="0" width="76" height="24" rx="6" fill="#0F172A" stroke="#334155"/><text x="248" y="16" text-anchor="middle" fill="#38BDF8">Tailwind</text>
+    </g>
+  </g>
+</svg>

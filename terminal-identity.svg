@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Sajid Durrani Live Identity Terminal and 3D Capability Radar">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1A"/>
+      <stop offset="100%" stop-color="#0E1429"/>
+    </linearGradient>
+    <linearGradient id="termHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="cyanBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.32"/>
+    </linearGradient>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070C1A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="drop3d" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes sweep {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes radarBreath {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    .cursor { animation: blink 1s step-end infinite; }
+    .sweep-arm { transform-origin: 965px 190px; animation: sweep 5.5s linear infinite; }
+    .radar-poly { animation: radarBreath 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- LEFT PANEL: 3D ELEVATED GLASS TERMINAL (x=14..726, y=12..344) -->
+  <g filter="url(#drop3d)">
+    <!-- 3D Bottom Thickness Edge -->
+    <rect x="18" y="18" width="710" height="330" rx="18" fill="#1E1B4B" opacity="0.6"/>
+    <!-- Main Terminal Body -->
+    <rect x="14" y="12" width="710" height="330" rx="18" fill="url(#panelBg)" stroke="url(#cyanBorder)" stroke-width="1.5"/>
+
+    <!-- Terminal Title Bar -->
+    <path d="M 14 30 Q 14 12 32 12 L 706 12 Q 724 12 724 30 L 724 50 L 14 50 Z" fill="url(#termHeader)"/>
+    <line x1="14" y1="50" x2="724" y2="50" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Traffic Lights -->
+    <circle cx="38" cy="31" r="6" fill="#EF4444"/>
+    <circle cx="58" cy="31" r="6" fill="#F59E0B"/>
+    <circle cx="78" cy="31" r="6" fill="#10B981"/>
+    <text x="369" y="35" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#94A3B8">sajid@zentrix-edge:~/identity — zsh</text>
+
+    <!-- Terminal Command Prompt -->
+    <g transform="translate(36, 78)" class="mono" font-size="13">
+      <text x="0" y="0">
+        <tspan fill="#10B981" font-weight="700">➜</tspan>
+        <tspan fill="#00F0FF" font-weight="700"> ~/sajid</tspan>
+        <tspan fill="#64748B"> git:(</tspan><tspan fill="#F43F5E">main</tspan><tspan fill="#64748B">)</tspan>
+        <tspan fill="#E2E8F0"> cat identity.json</tspan>
+      </text>
+
+      <!-- JSON Dossier Content -->
+      <text x="0" y="28" fill="#64748B">{</text>
+
+      <text x="18" y="52">
+        <tspan fill="#A855F7">"architect"</tspan><tspan fill="#94A3B8">: </tspan>
+        <tspan fill="#F8FAFC" font-weight="700">"Muhammad Sajid Durrani"</tspan><tspan fill="#64748B">,</tspan>
+      </text>
+
+      <text x="18" y="76">
+        <tspan fill="#A855F7">"role"</tspan><tspan fill="#94A3B8">: </tspan>
+        <tspan fill="#38BDF8">"Full-Stack AI Engineer &amp; UI/UX Architect"</tspan><tspan fill="#64748B">,</tspan>
+      </text>
+
+      <text x="18" y="100">
+        <tspan fill="#A855F7">"venture"</tspan><tspan fill="#94A3B8">: </tspan>
+        <tspan fill="#6EE7B7">"Co-Founder @ Zentrix Edge (AI &amp; SaaS Agency)"</tspan><tspan fill="#64748B">,</tspan>
+      </text>
+
+      <text x="18" y="124">
+        <tspan fill="#A855F7">"superpowers"</tspan><tspan fill="#94A3B8">: [</tspan>
+        <tspan fill="#FDE047">"RAG &amp; Voice AI"</tspan><tspan fill="#64748B">, </tspan>
+        <tspan fill="#FDE047">"Three.js &amp; GSAP 3D"</tspan><tspan fill="#64748B">, </tspan>
+        <tspan fill="#FDE047">"Next.js SaaS"</tspan><tspan fill="#94A3B8">],</tspan>
+      </text>
+
+      <text x="18" y="148">
+        <tspan fill="#A855F7">"philosophy"</tspan><tspan fill="#94A3B8">: </tspan>
+        <tspan fill="#E2E8F0">"Sub-second UX + evidence-grounded AI + zero fluff"</tspan><tspan fill="#64748B">,</tspan>
+      </text>
+
+      <text x="18" y="172">
+        <tspan fill="#A855F7">"shipping_from"</tspan><tspan fill="#94A3B8">: </tspan>
+        <tspan fill="#38BDF8">"Peshawar, Pakistan → Worldwide"</tspan><tspan fill="#64748B">,</tspan>
+      </text>
+
+      <text x="18" y="196">
+        <tspan fill="#A855F7">"status"</tspan><tspan fill="#94A3B8">: </tspan>
+        <tspan fill="#10B981" font-weight="700">"Building next-gen AI interfaces &amp; spatial web"</tspan>
+      </text>
+
+      <text x="0" y="220" fill="#64748B">}</text>
+
+      <!-- Active Blinking Prompt -->
+      <text x="0" y="246">
+        <tspan fill="#10B981" font-weight="700">➜</tspan>
+        <tspan fill="#00F0FF" font-weight="700"> ~/sajid</tspan>
+        <tspan fill="#94A3B8"> ./launch --creative-mode=PEAK </tspan>
+      </text>
+      <rect class="cursor" x="342" y="233" width="9" height="16" rx="1.5" fill="#00F0FF" filter="url(#glowSoft)"/>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL: 3D HOLOGRAPHIC SKILL RADAR (x=746..1186, y=12..344) -->
+  <g filter="url(#drop3d)">
+    <rect x="750" y="18" width="436" height="330" rx="18" fill="#0E172A" opacity="0.65"/>
+    <rect x="746" y="12" width="436" height="330" rx="18" fill="url(#panelBg)" stroke="url(#cyanBorder)" stroke-width="1.5"/>
+
+    <!-- Header Strip -->
+    <text x="772" y="42" class="mono" font-size="11.5" font-weight="700" fill="#00F0FF" letter-spacing="2">CAPABILITY TELEMETRY</text>
+    <text x="1156" y="42" text-anchor="end" class="mono" font-size="11" fill="#10B981">● LIVE SCAN</text>
+    <line x1="770" y1="54" x2="1158" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Radial Backdrop Glow -->
+    <circle cx="965" cy="190" r="115" fill="url(#radarGlow)"/>
+
+    <!-- Concentric Pentagon Grids (Center 965, 190; 5 vertices at -90, -18, 54, 126, 198 deg) -->
+    <!-- R = 95 -->
+    <polygon points="965,95 1055,161 1021,267 909,267 875,161" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+    <!-- R = 68 -->
+    <polygon points="965,122 1030,169 1005,245 925,245 900,169" fill="none" stroke="#1E293B" stroke-width="1"/>
+    <!-- R = 40 -->
+    <polygon points="965,150 1003,178 989,222 941,222 927,178" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Spokes -->
+    <g stroke="#1E293B" stroke-width="1">
+      <line x1="965" y1="190" x2="965" y2="95"/>
+      <line x1="965" y1="190" x2="1055" y2="161"/>
+      <line x1="965" y1="190" x2="1021" y2="267"/>
+      <line x1="965" y1="190" x2="909" y2="267"/>
+      <line x1="965" y1="190" x2="875" y2="161"/>
+    </g>
+
+    <!-- Rotating Radar Scan Arm -->
+    <g class="sweep-arm">
+      <path d="M 965 190 L 965 95 A 95 95 0 0 1 1035 126 Z" fill="#00F0FF" fill-opacity="0.14"/>
+      <line x1="965" y1="190" x2="965" y2="95" stroke="#00F0FF" stroke-width="1.8" filter="url(#glowSoft)"/>
+    </g>
+
+    <!-- Skill Polygon (Frontend 96%, AI/RAG 92%, Full-Stack 94%, QA/DevOps 86%, 3D/Motion 95%) -->
+    <polygon class="radar-poly" points="965,99 1048,163 1018,262 917,256 879,162" fill="url(#radarFill)" stroke="#00F0FF" stroke-width="2" filter="url(#glowSoft)"/>
+
+    <!-- Glowing Skill Vertex Nodes -->
+    <g fill="#FFFFFF" stroke="#00F0FF" stroke-width="2" filter="url(#glowSoft)">
+      <circle cx="965" cy="99" r="4"/>
+      <circle cx="1048" cy="163" r="4"/>
+      <circle cx="1018" cy="262" r="4"/>
+      <circle cx="917" cy="256" r="4"/>
+      <circle cx="879" cy="162" r="4"/>
+    </g>
+
+    <!-- Axis Labels (cleanly positioned outside the pentagon) -->
+    <text x="965" y="82" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F8FAFC">FRONTEND · 96%</text>
+    <text x="1064" y="158" text-anchor="start" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">AI / RAG</text>
+    <text x="1064" y="172" text-anchor="start" class="mono" font-size="10" fill="#94A3B8">92%</text>
+
+    <text x="1028" y="286" text-anchor="start" class="mono" font-size="10.5" font-weight="700" fill="#C084FC">FULL-STACK · 94%</text>
+    <text x="902" y="286" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">QA / CI · 88%</text>
+
+    <text x="866" y="158" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#FDE047">3D / UX</text>
+    <text x="866" y="172" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">95%</text>
+
+    <!-- Footer Micro Readout -->
+    <rect x="772" y="304" width="386" height="24" rx="6" fill="#0B1325" stroke="#1E293B" stroke-width="1"/>
+    <text x="965" y="320" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">
+      MODE: <tspan fill="#00F0FF" font-weight="700">END-TO-END ARCHITECT</tspan>  |  PRECISION: <tspan fill="#10B981" font-weight="700">99.9%</tspan>
+    </text>
+  </g>
+</svg>

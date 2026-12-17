@@ -54,3 +54,43 @@
 <a href="mailto:sajiddurrani987@gmail.com"><img src="./assets/footer.svg" alt="Let's build something unforgettable" width="100%" /></a>
 
 </div>
+
+
+---
+
+# Sajid Durrani — Full-Stack Developer & AI Systems Engineer
+
+**Full-Stack Developer | Next.js • TypeScript • Node.js | AI Systems & RAG Chatbots | Peshawar, Pakistan**
+
+I build production web products and retrieval-powered AI systems — from polished Next.js interfaces to Node.js APIs, voice agents, and RAG chatbots that answer from real business documents.
+
+## Full-Stack Development
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, motion-led UI/UX
+- **Backend:** Node.js, REST APIs, PostgreSQL, Supabase, authentication & real-time features
+- **Delivery:** SaaS dashboards, CRM systems, e-commerce and brand sites, deployed on Vercel
+
+## AI Systems & RAG Chatbots
+
+- **RAG chatbots:** document-grounded assistants with embeddings, vector search, and cited answers
+- **Voice & multimodal AI:** enterprise voice agents and AI products that combine text, voice, and vision
+- **AI engineering:** Python, LLM integration, prompt systems, and AI devtools
+
+## Selected Work
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **SOP Forge** | Enterprise voice AI — turns company SOPs into a voice agent that answers from approved procedures | [Live](https://ai-sop-forge.vercel.app) · [Repo](https://github.com/msajiddurrani/SOP-FORGE) |
+| **Vanguard Athletic Lab** | Multimodal AI fitness platform built with TypeScript | [Live](https://vangaurd-beta.vercel.app) · [Repo](https://github.com/msajiddurrani/vangaurd-lab) |
+| **Axiom CRM** | Real-time SaaS CRM built with TypeScript | [Live](https://axiom-sable.vercel.app) · [Repo](https://github.com/msajiddurrani/axiom) |
+| **Portfolio** | Personal portfolio — full-stack engineering, AI systems, and interface craft | [Live](https://msajiddurrani.vercel.app/) · [Repo](https://github.com/msajiddurrani/M.Sajid-Durrani) |
+
+## Connect
+
+- **Portfolio:** https://msajiddurrani.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/sajiddurrani
+- **Fiverr:** https://www.fiverr.com/sajid_durrani1
+- **Upwork:** https://www.upwork.com/freelancers/~01e5fc628ee4be99df
+- **GitHub:** https://github.com/msajiddurrani
+
+📍 Peshawar, Pakistan — working with clients worldwide.
